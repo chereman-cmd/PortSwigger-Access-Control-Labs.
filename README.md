@@ -18,11 +18,10 @@ Access control is used to make sure that users can only access the pages and inf
 
 ## 3. Tools Used
 
-- PortSwigger Web Security Academy:
-- Burp Suite:
-- Web Browser:
+- PortSwigger Web Security Academy
+- Burp Suite
+- Web Browser
 
----
 
 ## 4. Practical Lab Exercises
 
