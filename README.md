@@ -43,8 +43,8 @@ Access control is used to make sure that users can only access the pages and inf
 I found that the website was using a cookie to check whether a user was an administrator. Since I could change the cookie myself, I was able to get admin access without having the proper permission.
 
  Evidence: 
-(screenshots/lab1.png)
-(screenshots/lab1solved.png)
+screenshots/lab1.png
+screenshots/lab1solved.png
 
 
 ### Lab 2: User ID Controlled by Request Parameter with Unpredictable User IDs
@@ -67,9 +67,9 @@ The website did not properly check whether the logged-in user had permission to 
 
  Evidence:
 
- (screenshots/lab2.png)
- (screenshots/lab2solved1.png)
- (screenshots/lab2solved2.png)
+ screenshots/lab2.png
+ screenshots/lab2solved1.png
+ screenshots/lab2solved2.png
 
 
 
@@ -94,8 +94,8 @@ I found that the website was not properly checking access restrictions when the 
  
  Evidence: 
 
- (screenshots/lab3.png)
- (screensots/lab3solved.png)
+ screenshots/lab3.png
+ screensots/lab3solved.png
 
 
 ## 6. Conclusion
