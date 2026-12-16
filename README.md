@@ -43,8 +43,9 @@ Access control is used to make sure that users can only access the pages and inf
 I found that the website was using a cookie to check whether a user was an administrator. Since I could change the cookie myself, I was able to get admin access without having the proper permission.
 
  Evidence: 
-screenshots/lab1.png
-screenshots/lab1solved.png
+![Lab 1](screenshots/lab1.png)
+
+![Lab 1 Solved](screenshots/lab1solved.png)
 
 
 ### Lab 2: User ID Controlled by Request Parameter with Unpredictable User IDs
@@ -66,11 +67,11 @@ screenshots/lab1solved.png
 The website did not properly check whether the logged-in user had permission to access the requested account. Because of this, I could change the user ID and access another user's information.
 
  Evidence:
+![Lab 2](screenshots/lab2.png)
 
- screenshots/lab2.png
- screenshots/lab2solved1.png
- screenshots/lab2solved2.png
+![Lab 2 Solved 1](screenshots/lab2solved1.png)
 
+![Lab 2 Solved 2](screenshots/lab2solved2.png)
 
 
 ### Lab 3: URL-Based Access Control Can Be Circumvented
@@ -94,9 +95,8 @@ I found that the website was not properly checking access restrictions when the 
  
  Evidence: 
 
- screenshots/lab3.png
- screensots/lab3solved.png
-
+![Lab 3](screenshots/lab3.png)
+![Lab 3 Solved](screenshots/lab3solved.png)
 
 ## 6. Conclusion
 
