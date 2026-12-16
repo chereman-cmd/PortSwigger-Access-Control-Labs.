@@ -96,7 +96,7 @@ I found that the website was not properly checking access restrictions when the 
  Evidence: 
 
 ![Lab 3](screenshots/lab3.png)
-![Lab 3 Solved](screenshots/lab3solved.png)
+![Lab 3 Soved](screenshots/lab3soved.png)
 
 ## 6. Conclusion
 
